@@ -92,7 +92,7 @@ class HHService:
 
             if area:
                 params["area"] = area
-            if min_salary is not None:
+            if min_salary is not None and min_salary > 0:
                 params["salary"] = min_salary
                 params["only_with_salary"] = True
             if remote_only:
